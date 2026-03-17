@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Order Your Custom Portrait — Pricing &amp; How It Works</title>
+  <meta name="description" content="Choose your custom digital portrait style, see transparent pricing tiers, and upload a photo to start your personalized printable portrait with BuildByTestudio." />
+  <link rel="canonical" href="https://www.buildbytestudio.com/custom-portrait/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Order Your Custom Portrait — Pricing &amp; How It Works" />
+  <meta property="og:description" content="Transparent pricing, simple three-step process, and upload form for your custom digital portrait." />
+  <meta property="og:url" content="https://www.buildbytestudio.com/custom-portrait/" />
+  <meta property="og:image" content="https://www.buildbytestudio.com/assets/images/custom-portrait-pricing-social.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Order Your Custom Portrait — Pricing &amp; How It Works" />
+  <meta name="twitter:description" content="Select your portrait style, review pricing bands, and upload your photo to start." />
+  <meta name="twitter:image" content="https://www.buildbytestudio.com/assets/images/custom-portrait-pricing-social.jpg" />
+
+  <link rel="icon" href="/assets/images/favicon-32.png" sizes="32x32" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+
+  <style>
+    :root {
+      --color-bg: #f8f7f4;
+      --color-bg-alt: #ffffff;
+      --color-text: #111827;
+      --color-muted: #6b7280;
+      --color-border: #e5e7eb;
+      --accent: #111827;
+      --max-width: 1120px;
+      --radius-md: 12px;
+      --shadow-subtle: 0 8px 25px rgba(15, 23, 42, 0.04);
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 2px solid #111827;
+      outline-offset: 3px;
+    }
+    .page { min-height: 100vh; display:flex; flex-direction:column; }
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(to bottom, rgba(248,247,244,.96), rgba(248,247,244,.9));
+      border-bottom: 1px solid rgba(229,231,235,.7);
+    }
+    .site-header__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display:flex; align-items:center; justify-content:space-between;
+      gap:1.5rem;
+    }
+    .brand { display:flex; align-items:center; gap:0.75rem; }
+    .brand__mark {
+      width:32px; height:32px; border-radius:999px;
+      border:1px solid var(--color-border);
+      display:flex; align-items:center; justify-content:center;
+      background: radial-gradient(circle at 0 0,#e5e7eb,#f9fafb);
+      font-size:0.9rem; font-weight:600;
+    }
+    .brand__text-main {
+      font-size:0.98rem; font-weight:600;
+      letter-spacing:0.06em; text-transform:uppercase;
+    }
+    .brand__text-sub { font-size:0.75rem; color:var(--color-muted); }
+    .site-nav { display:flex; align-items:center; gap:1.5rem; font-size:0.9rem; }
+    .site-nav__link { color:#6b7280; padding:0.25rem 0; }
+    .site-nav__link--active { color:var(--color-text); }
+    .breadcrumb {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem 0.25rem;
+      font-size: 0.78rem;
+      color: var(--color-muted);
+    }
+    .breadcrumb nav { display:inline-flex; gap:0.3rem; align-items:center; }
+    .breadcrumb__separator { color:#d1d5db; }
+    .layout { flex:1; }
+    .section { padding: 2rem 1.25rem 2.5rem; }
+    .section__inner { max-width: var(--max-width); margin:0 auto; }
+    .section__eyebrow {
+      font-size:0.8rem; letter-spacing:0.16em;
+      text-transform:uppercase; color:var(--color-muted);
+      margin-bottom:0.4rem;
+    }
+    h1 {
+      font-size:1.7rem; margin:0 0 0.6rem;
+      letter-spacing:-0.03em;
+    }
+    .lede {
+      font-size:0.98rem; color:var(--color-muted);
+      max-width:40rem; line-height:1.7;
+    }
+    .grid {
+      display:grid; gap:1.5rem;
+      grid-template-columns:3fr 2.2fr;
+      align-items:start;
+      margin-top:1.75rem;
+    }
+    .pricing-grid {
+      display:grid; gap:1rem;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      margin-top:1.5rem;
+    }
+    .card {
+      background-color:var(--color-bg-alt);
+      border-radius:var(--radius-md);
+      border:1px solid rgba(229,231,235,.9);
+      box-shadow:var(--shadow-subtle);
+      padding:1.1rem 1.15rem 1.2rem;
+      font-size:0.9rem;
+    }
+    .card__kicker {
+      font-size:0.75rem;
+      text-transform:uppercase;
+      letter-spacing:0.16em;
+      color:var(--color-muted);
+      margin-bottom:0.35rem;
+    }
+    .card__title {
+      font-size:1rem; margin:0 0 0.25rem;
+    }
+    .card__price {
+      font-size:1.05rem;
+      font-weight:600;
+      margin-bottom:0.4rem;
+    }
+    .card__meta {
+      font-size:0.78rem; color:var(--color-muted);
+    }
+    .card ul {
+      margin:0.7rem 0 0.7rem;
+      padding-left:1.1rem;
+    }
+    .card li { margin-bottom:0.2rem; }
+    .pill {
+      display:inline-flex; align-items:center;
+      padding:0.25rem 0.6rem;
+      border-radius:999px;
+      font-size:0.78rem;
+      border:1px solid var(--color-border);
+      color:var(--color-muted);
+      margin-right:0.4rem;
+      margin-bottom:0.3rem;
+    }
+    .pill--accent {
+      border-color:var(--accent);
+      color:var(--accent);
+      background-color:#f9fafb;
+    }
+    .field {
+      display:flex; flex-direction:column;
+      gap:0.35rem; margin-bottom:0.8rem;
+      font-size:0.85rem;
+    }
+    .field__label {
+      font-size:0.8rem; color:var(--color-muted);
+    }
+    .field__input,
+    .field__textarea,
+    .field__select {
+      border-radius:999px;
+      border:1px solid var(--color-border);
+      padding:0.55rem 0.75rem;
+      font-size:0.85rem;
+      font-family:inherit;
+      background-color:#ffffff;
+    }
+    .field__textarea {
+      border-radius:12px;
+      min-height:96px;
+      resize:vertical;
+    }
+    .field__hint {
+      font-size:0.75rem;
+      color:var(--color-muted);
+    }
+    .field__error {
+      font-size:0.75rem;
+      color:#b91c1c;
+      display:none;
+    }
+    .field--error .field__error { display:block; }
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center;
+      border-radius:999px;
+      padding:0.6rem 1.4rem;
+      font-size:0.9rem;
+      border:1px solid transparent;
+      background-color:var(--accent);
+      color:#f9fafb;
+      cursor:pointer;
+      box-shadow:0 16px 38px rgba(15,23,42,.24);
+    }
+    .btn--ghost {
+      background-color:transparent;
+      color:var(--accent);
+      border-color:var(--color-border);
+      box-shadow:none;
+    }
+    .list-inline {
+      display:flex; flex-wrap:wrap; gap:0.4rem;
+      padding:0; margin:0.75rem 0 0;
+      list-style:none;
+      font-size:0.8rem;
+      color:var(--color-muted);
+    }
+    .site-footer {
+      border-top:1px solid rgba(229,231,235,.9);
+      padding:1.4rem 1.25rem 1.7rem;
+      background-color:#f3f4f6;
+      font-size:0.8rem; color:var(--color-muted);
+    }
+    .site-footer__inner {
+      max-width:var(--max-width); margin:0 auto;
+      display:flex; justify-content:space-between;
+      flex-wrap:wrap; gap:1.2rem;
+    }
+    .site-footer__nav { display:flex; flex-wrap:wrap; gap:0.75rem; }
+    .sr-only {
+      border:0; clip:rect(0 0 0 0); height:1px;
+      margin:-1px; overflow:hidden; padding:0;
+      position:absolute; width:1px; white-space:nowrap;
+    }
+    .skip-link {
+      position:absolute; left:0.75rem; top:-40px;
+      padding:0.4rem 0.7rem; background-color:#111827;
+      color:#f9fafb; border-radius:999px;
+      font-size:0.8rem; z-index:50;
+      transition:top 0.14s ease-out;
+    }
+    .skip-link:focus { top:0.75rem; }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns:minmax(0,1fr); }
+      .pricing-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    }
+    @media (max-width: 640px) {
+      .site-nav { display:none; }
+      .pricing-grid { grid-template-columns:minmax(0,1fr); }
+      .site-footer__inner { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="page">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="/" class="brand">
+          <div class="brand__mark" aria-hidden="true">Bb</div>
+          <div>
+            <div class="brand__text-main">BuildByTestudio</div>
+            <div class="brand__text-sub">Custom digital portraits</div>
+          </div>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="/" class="site-nav__link">Home</a>
+          <a href="/portfolio/" class="site-nav__link">Portfolio</a>
+          <a href="/custom-portrait/" class="site-nav__link site-nav__link--active">Custom Portrait</a>
+          <a href="/about/" class="site-nav__link">About</a>
+          <a href="/faq/" class="site-nav__link">FAQ</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/contact/" class="site-nav__link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="breadcrumb" aria-label="Breadcrumb">
+      <nav>
+        <span>Home</span>
+        <span class="breadcrumb__separator">/</span>
+        <span aria-current="page">Custom portrait</span>
+      </nav>
+    </div>
+
+    <main id="main" class="layout" tabindex="-1">
+      <section class="section" aria-labelledby="order-title">
+        <div class="section__inner">
+          <p class="section__eyebrow">Custom portraits</p>
+          <h1 id="order-title">Order your minimal, modern custom portrait</h1>
+          <p class="lede">
+            Choose a style, pick your size and upload a reference photo. BuildByTestudio turns your image into a clean, minimal line art illustration delivered as a high‑resolution digital file that you can print and reprint for years.
+          </p>
+
+          <div class="grid">
+            <section aria-labelledby="pricing-title">
+              <h2 id="pricing-title" class="sr-only">Portrait pricing</h2>
+              <div class="pricing-grid" aria-label="Pricing tiers">
+                <article class="card">
+                  <p class="card__kicker">Tier 01</p>
+                  <h3 class="card__title">Single subject</h3>
+                  <p class="card__price">From $65 USD</p>
+                  <p class="card__meta">Best for solo portraits or one pet in a minimal line art style.</p>
+                  <ul>
+                    <li>One person or pet</li>
+                    <li>Minimal line art or soft color block</li>
+                    <li>Up to 11×14&quot; print size</li>
+                  </ul>
+                  <p class="card__meta">Includes two proof revisions and a printing guide PDF.</p>
+                </article>
+
+                <article class="card">
+                  <p class="card__kicker">Tier 02</p>
+                  <h3 class="card__title">Couple or two subjects</h3>
+                  <p class="card__price">From $95 USD</p>
+                  <p class="card__meta">Perfect for couples, best‑friends or owner &amp; pet portraits.</p>
+                  <ul>
+                    <li>Two people or pets</li>
+                    <li>Choose minimal line art, soft color or hybrid</li>
+                    <li>Print‑ready files up to 16×20&quot;</li>
+                  </ul>
+                  <p class="card__meta">Most popular for anniversaries and wedding gifts.</p>
+                </article>
+
+                <article class="card">
+                  <p class="card__kicker">Tier 03</p>
+                  <h3 class="card__title">Family or small group</h3>
+                  <p class="card__price">From $135 USD</p>
+                  <p class="card__meta">Built for families, friend groups and multi‑pet portraits.</p>
+                  <ul>
+                    <li>Three to six subjects</li>
+                    <li>Minimal or soft color style with simple background</li>
+                    <li>Flexible layouts for standard frame sizes</li>
+                  </ul>
+                  <p class="card__meta">For larger groups or detailed environments, request a custom quote.</p>
+                </article>
+              </div>
+
+              <ul class="list-inline" aria-label="What every order includes">
+                <li>✓ 300 DPI PNG + print‑ready PDF</li>
+                <li>✓ Personal‑use printing rights</li>
+                <li>✓ 3–5 business day turnaround</li>
+                <li>✓ Two rounds of small edits</li>
+              </ul>
+            </section>
+
+            <aside aria-labelledby="order-form-title">
+              <div class="card">
+                <p class="card__kicker">Start your order</p>
+                <h2 id="order-form-title" class="card__title">Upload your photo &amp; request a quote</h2>
+                <p class="card__meta">
+                  Use the secure form below to send your reference image and preferences. We will confirm the final price and share a link to complete checkout (usually through our Etsy shop) before any payment is required.
+                </p>
+                <form id="order-form" enctype="multipart/form-data" novalidate>
+                  <div class="field">
+                    <label for="order-name" class="field__label">Name</label>
+                    <input type="text" id="order-name" name="name" class="field__input" required autocomplete="name" />
+                    <p class="field__error">Please enter your name.</p>
+                  </div>
+                  <div class="field">
+                    <label for="order-email" class="field__label">Email</label>
+                    <input type="email" id="order-email" name="email" class="field__input" required autocomplete="email" />
+                    <p class="field__error" id="order-email-error">Please enter a valid email.</p>
+                  </div>
+                  <div class="field">
+                    <label for="order-tier" class="field__label">Preferred tier</label>
+                    <select id="order-tier" name="tier" class="field__select">
+                      <option value="single">Single subject</option>
+                      <option value="couple">Couple / two subjects</option>
+                      <option value="family">Family / group (3–6)</option>
+                      <option value="not-sure">Not sure yet</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="order-style" class="field__label">Preferred style</label>
+                    <select id="order-style" name="style" class="field__select">
+                      <option value="minimal-line">Minimal line art</option>
+                      <option value="soft-color">Soft color blocks</option>
+                      <option value="hybrid">Hybrid (line + soft color)</option>
+                      <option value="recommend">Recommend what fits my photo</option>
+                    </select>
+                    <p class="field__hint">You can change this after seeing your proof.</p>
+                  </div>
+                  <div class="field">
+                    <label for="order-photo" class="field__label">Upload reference photo</label>
+                    <input
+                      type="file"
+                      id="order-photo"
+                      name="photo"
+                      class="field__input"
+                      accept=".jpg,.jpeg,.png,.webp,.heic"
+                    />
+                    <p class="field__hint">
+                      Clear, well‑lit photos work best. Maximum 10 MB. You can also share a cloud link in the notes instead of uploading here.
+                    </p>
+                  </div>
+                  <div class="field">
+                    <label for="order-notes" class="field__label">Notes for your portrait</label>
+                    <textarea
+                      id="order-notes"
+                      name="notes"
+                      class="field__textarea"
+                      rows="4"
+                      placeholder="Tell us who is in the portrait, any details to emphasize or simplify, and the date you need it by."
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="btn">Submit details</button>
+                  <p class="field__hint">
+                    This is an inquiry form only. After we review your photo, we will reply with a final quote and Etsy or direct checkout link.
+                  </p>
+                </form>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="turnaround-title">
+        <div class="section__inner">
+          <h2 id="turnaround-title">Turnaround, delivery and what you receive</h2>
+          <p class="lede">
+            Standard turnaround is 3–5 business days from photo approval to proof delivery. If you need your personalized printable portrait by a specific date, mention it in your notes and we will confirm whether a rush is possible.
+          </p>
+          <div class="grid" style="margin-top:1.5rem;">
+            <div>
+              <h3>Digital delivery only</h3>
+              <p>
+                All portraits are delivered digitally via email and download link. You receive a high‑resolution PNG file and a print‑ready PDF at 300 DPI, suitable for local or online printers. This approach keeps shipping costs low, reduces environmental impact and lets you choose frames that match your space.
+              </p>
+              <h3>File sizes and ratios</h3>
+              <p>
+                We typically export files that work for 5×7, 8×10, 11×14 and 16×20 frames. If you already have a specific frame size, let us know so we can design and crop your custom digital portrait around that size from the start.
+              </p>
+            </div>
+            <div>
+              <h3>Suggested image sizes and formats</h3>
+              <p>
+                For best results, upload photos that are at least 2000 pixels on the shortest side and not heavily compressed. Phone photos taken in good daylight are usually perfect. Avoid screenshots or images pulled from social media if possible.
+              </p>
+              <p>
+                We recommend saving your final artwork as both a high‑resolution WebP or JPG for sharing online and a PDF for printing. More printing tips can be found in our
+                <a href="/blog/">portrait tips blog</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <div class="brand">
+            <div class="brand__mark" aria-hidden="true">Bb</div>
+            <div>
+              <div class="brand__text-main">BuildByTestudio</div>
+              <div class="brand__text-sub">Custom digital portraits</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <nav class="site-footer__nav" aria-label="Footer navigation">
+            <a href="/portfolio/">Portfolio</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+          <p>© <span id="year"></span> BuildByTestudio.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/assets/js/main.js" defer></script>
+  <script>
+    (function () {
+      var form = document.getElementById("order-form");
+      if (!form) return;
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var nameInput = document.getElementById("order-name");
+        var emailInput = document.getElementById("order-email");
+        var nameField = nameInput ? nameInput.closest(".field") : null;
+        var emailField = emailInput ? emailInput.closest(".field") : null;
+
+        if (nameField) nameField.classList.remove("field--error");
+        if (emailField) emailField.classList.remove("field--error");
+
+        var hasError = false;
+        if (!nameInput || !nameInput.value.trim()) {
+          if (nameField) nameField.classList.add("field--error");
+          hasError = true;
+        }
+        if (!emailInput || !emailInput.value.trim()) {
+          if (emailField) emailField.classList.add("field--error");
+          hasError = true;
+        }
+        if (hasError) return;
+
+        alert("Thank you! We will review your photo and email you with a quote and checkout link within 1–2 business days.");
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
+
+

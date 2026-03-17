@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>About BuildByTestudio</title>
+  <meta name="description" content="Meet Salman, the founder of BuildByTestudio. Learn how our minimal custom digital portraits are created from your photo and delivered print-ready." />
+  <link rel="canonical" href="https://www.buildbytestudio.com/about/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About BuildByTestudio" />
+  <meta property="og:description" content="Founder story, process, and studio approach to minimal custom digital portraits." />
+  <meta property="og:url" content="https://www.buildbytestudio.com/about/" />
+  <meta property="og:image" content="https://www.buildbytestudio.com/assets/images/about-buildbytestudio-social.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About BuildByTestudio" />
+  <meta name="twitter:description" content="Founder story, process, and studio approach to minimal custom digital portraits." />
+  <meta name="twitter:image" content="https://www.buildbytestudio.com/assets/images/about-buildbytestudio-social.jpg" />
+
+  <link rel="icon" href="/assets/images/favicon-32.png" sizes="32x32" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+
+  <style>
+    :root {
+      --color-bg: #f8f7f4;
+      --color-bg-alt: #ffffff;
+      --color-text: #111827;
+      --color-muted: #6b7280;
+      --color-border: #e5e7eb;
+      --max-width: 1120px;
+      --radius-md: 12px;
+      --shadow-subtle: 0 8px 25px rgba(15, 23, 42, 0.04);
+    }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--color-text); background:var(--color-bg); }
+    a { color:inherit; text-decoration:none; }
+    a:focus-visible, button:focus-visible { outline:2px solid #111827; outline-offset:3px; }
+    img { max-width:100%; display:block; }
+    .page { min-height:100vh; display:flex; flex-direction:column; }
+    .site-header {
+      position:sticky; top:0; z-index:40;
+      backdrop-filter:blur(18px);
+      background:linear-gradient(to bottom, rgba(248,247,244,.96), rgba(248,247,244,.9));
+      border-bottom:1px solid rgba(229,231,235,.7);
+    }
+    .site-header__inner {
+      max-width:var(--max-width); margin:0 auto;
+      padding:0.85rem 1.25rem;
+      display:flex; align-items:center; justify-content:space-between; gap:1.5rem;
+    }
+    .brand { display:flex; align-items:center; gap:0.75rem; }
+    .brand__mark {
+      width:32px; height:32px; border-radius:999px; border:1px solid var(--color-border);
+      display:flex; align-items:center; justify-content:center;
+      background:radial-gradient(circle at 0 0, #e5e7eb, #f9fafb);
+      font-size:0.9rem; font-weight:600;
+    }
+    .brand__text-main { font-size:0.98rem; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; }
+    .brand__text-sub { font-size:0.75rem; color:var(--color-muted); }
+    .site-nav { display:flex; align-items:center; gap:1.5rem; font-size:0.9rem; }
+    .site-nav__link { color:var(--color-muted); padding:0.25rem 0; }
+    .site-nav__link--active { color:var(--color-text); }
+    .breadcrumb {
+      max-width:var(--max-width); margin:0 auto;
+      padding:0.75rem 1.25rem 0.25rem;
+      font-size:0.78rem; color:var(--color-muted);
+    }
+    .breadcrumb nav { display:inline-flex; gap:0.3rem; align-items:center; }
+    .breadcrumb__separator { color:#d1d5db; }
+    main { flex:1; }
+    .section { padding:2rem 1.25rem 2.5rem; }
+    .section__inner { max-width:var(--max-width); margin:0 auto; }
+    .section__eyebrow { font-size:0.8rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-muted); margin-bottom:0.45rem; }
+    h1 { font-size:1.7rem; margin:0 0 0.6rem; letter-spacing:-0.03em; }
+    .lede { font-size:0.98rem; color:var(--color-muted); max-width:44rem; line-height:1.75; }
+    .grid { display:grid; grid-template-columns: 3fr 2fr; gap:1.5rem; align-items:start; margin-top:1.7rem; }
+    .card {
+      background:var(--color-bg-alt);
+      border:1px solid rgba(229,231,235,.9);
+      border-radius:var(--radius-md);
+      box-shadow:var(--shadow-subtle);
+      padding:1.1rem 1.15rem 1.2rem;
+    }
+    .card h2 { margin:0 0 0.5rem; font-size:1.05rem; }
+    .card p { margin:0 0 0.75rem; line-height:1.85; color:var(--color-muted); }
+    .process {
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap:1rem;
+      margin-top:1.25rem;
+    }
+    figure { margin:0; }
+    figcaption { font-size:0.78rem; color:var(--color-muted); margin-top:0.4rem; line-height:1.5; }
+    .video {
+      border-radius:var(--radius-md);
+      border:1px solid rgba(229,231,235,.9);
+      background:linear-gradient(135deg, #f9fafb, #f3f4f6);
+      padding:1.1rem;
+      display:flex;
+      flex-direction:column;
+      gap:0.6rem;
+    }
+    .video__placeholder {
+      border-radius:12px;
+      border:1px solid rgba(209,213,219,.9);
+      background:radial-gradient(circle at 0 0, #e5e7eb, #f9fafb);
+      min-height:210px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:0.9rem;
+      color:var(--color-muted);
+      text-align:center;
+      padding:1rem;
+    }
+    .site-footer {
+      border-top:1px solid rgba(229,231,235,.9);
+      padding:1.4rem 1.25rem 1.7rem;
+      background:#f3f4f6;
+      font-size:0.8rem; color:var(--color-muted);
+    }
+    .site-footer__inner {
+      max-width:var(--max-width); margin:0 auto;
+      display:flex; justify-content:space-between; flex-wrap:wrap; gap:1.2rem;
+    }
+    .site-footer__nav { display:flex; flex-wrap:wrap; gap:0.75rem; }
+    .skip-link {
+      position:absolute; left:0.75rem; top:-40px;
+      padding:0.4rem 0.7rem; background:#111827; color:#f9fafb;
+      border-radius:999px; font-size:0.8rem; z-index:50; transition:top 0.14s ease-out;
+    }
+    .skip-link:focus { top:0.75rem; }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns:minmax(0, 1fr); }
+      .process { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .site-nav { display:none; }
+      .process { grid-template-columns: minmax(0, 1fr); }
+      .site-footer__inner { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="page">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="/" class="brand">
+          <div class="brand__mark" aria-hidden="true">Bb</div>
+          <div>
+            <div class="brand__text-main">BuildByTestudio</div>
+            <div class="brand__text-sub">Custom digital portraits</div>
+          </div>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="/" class="site-nav__link">Home</a>
+          <a href="/portfolio/" class="site-nav__link">Portfolio</a>
+          <a href="/custom-portrait/" class="site-nav__link">Custom Portrait</a>
+          <a href="/about/" class="site-nav__link site-nav__link--active">About</a>
+          <a href="/faq/" class="site-nav__link">FAQ</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/contact/" class="site-nav__link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="breadcrumb" aria-label="Breadcrumb">
+      <nav>
+        <span>Home</span>
+        <span class="breadcrumb__separator">/</span>
+        <span aria-current="page">About</span>
+      </nav>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section class="section" aria-labelledby="about-title">
+        <div class="section__inner">
+          <p class="section__eyebrow">About</p>
+          <h1 id="about-title">A minimal studio built for meaningful gifts</h1>
+          <p class="lede">
+            BuildByTestudio creates custom digital portraits with clean lines, quiet color, and plenty of whitespace. The studio is run by Salman — a designer who believes a portrait should feel calm on the wall and instantly recognizable as “you.”
+          </p>
+
+          <div class="grid">
+            <article class="card">
+              <h2>Founder story</h2>
+              <p>
+                Salman started BuildByTestudio after making a simple line drawing for a friend’s anniversary. The response was immediate: the artwork felt personal, but it also fit modern interiors because it did not compete with everything else in the room. That balance — sentimental and minimal — became the studio’s signature.
+              </p>
+              <p>
+                Today, every portrait is still made by hand from your reference photo. The goal is not to “trace” a picture, but to translate it into a refined composition: clear silhouettes, balanced negative space, and subtle choices around line weight and background tone.
+              </p>
+              <p>
+                If you are looking for a custom digital portrait that prints cleanly, works across frame sizes, and feels timeless rather than trendy, you are in the right place.
+              </p>
+            </article>
+
+            <aside class="card" aria-label="Studio principles">
+              <h2>What we optimize for</h2>
+              <p>
+                Our portraits are designed to be easy to live with. That means a neutral palette, simple shapes, and export settings that keep prints crisp at common sizes.
+              </p>
+              <ul>
+                <li>Minimal line art portrait styles that stay elegant over time</li>
+                <li>Print‑ready files with clear sizing recommendations</li>
+                <li>Fast, friendly communication during proof review</li>
+              </ul>
+              <p>
+                Want to see examples? Browse the <a href="/portfolio/">portfolio gallery</a>, then start on the <a href="/custom-portrait/">custom portrait page</a>.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="process-title">
+        <div class="section__inner">
+          <p class="section__eyebrow">Process</p>
+          <h2 id="process-title">From photo to finished portrait</h2>
+          <p class="lede">
+            Our workflow is simple and structured. Each step is designed to keep you informed and to protect quality at the final print size.
+          </p>
+
+          <div class="process" aria-label="Process images">
+            <figure class="card">
+              <img src="/assets/images/process-photo-selection.webp" alt="A clean workspace with a phone photo selected for portrait illustration" loading="lazy" />
+              <figcaption>1) Photo selection and style direction — we check clarity, lighting, and composition.</figcaption>
+            </figure>
+            <figure class="card">
+              <img src="/assets/images/process-sketch-linework.webp" alt="Early linework sketch of a minimal portrait on a neutral background" loading="lazy" />
+              <figcaption>2) Linework and refinement — clean outlines, balanced proportions, minimal detail.</figcaption>
+            </figure>
+            <figure class="card">
+              <img src="/assets/images/process-final-export.webp" alt="Final portrait export preview showing print sizes and file formats" loading="lazy" />
+              <figcaption>3) Final export — high‑resolution PNG + print‑ready PDF at 300 DPI.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="video-title">
+        <div class="section__inner">
+          <p class="section__eyebrow">Studio</p>
+          <h2 id="video-title">Short studio video (placeholder)</h2>
+          <div class="video" role="region" aria-label="Video placeholder">
+            <div class="video__placeholder">
+              Replace this block with an embedded studio video (YouTube/Vimeo) or a self‑hosted MP4.
+              <br /><br />
+              Suggested: 30–45 seconds showing photo → sketch → final export.
+            </div>
+            <p style="margin:0;color:var(--color-muted);font-size:0.85rem;line-height:1.7;">
+              Tip for SEO and performance: use a lightweight poster image and load the actual video player only after a user click.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="brand">
+          <div class="brand__mark" aria-hidden="true">Bb</div>
+          <div>
+            <div class="brand__text-main">BuildByTestudio</div>
+            <div class="brand__text-sub">Custom digital portraits</div>
+          </div>
+        </div>
+        <div>
+          <nav class="site-footer__nav" aria-label="Footer navigation">
+            <a href="/custom-portrait/">Order</a>
+            <a href="/portfolio/">Portfolio</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+          <p>© <span id="year"></span> BuildByTestudio.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
+
+

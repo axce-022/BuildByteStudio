@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Custom Digital Portraits | BuildByTestudio</title>
+  <meta name="description" content="Personalized high-res digital portraits for anniversaries and gifts. Upload a photo → receive proof → print or display." />
+  <link rel="canonical" href="https://www.buildbytestudio.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Custom Digital Portraits | BuildByTestudio" />
+  <meta property="og:description" content="Personalized high-res digital portraits for anniversaries and gifts. Upload a photo → receive proof → print or display." />
+  <meta property="og:url" content="https://www.buildbytestudio.com/" />
+  <meta property="og:image" content="https://www.buildbytestudio.com/assets/images/custom-portrait-hero-social.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Custom Digital Portraits | BuildByTestudio" />
+  <meta name="twitter:description" content="Personalized high-res digital portraits for anniversaries and gifts. Upload a photo → receive proof → print or display." />
+  <meta name="twitter:image" content="https://www.buildbytestudio.com/assets/images/custom-portrait-hero-social.jpg" />
+
+  <!-- Favicon & Icons (placeholders, replace with real assets) -->
+  <link rel="icon" href="/assets/images/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="/assets/images/favicon-192.png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+
+  <!-- Critical CSS (inline for fast LCP) -->
+  <style>
+    :root {
+      --color-bg: #f8f7f4;
+      --color-bg-alt: #ffffff;
+      --color-text: #1f2933;
+      --color-muted: #6b7280;
+      --color-accent: #111827;
+      --color-accent-soft: #e5e7eb;
+      --color-border: #e5e7eb;
+      --color-focus: #111827;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max-width: 1120px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.12);
+      --shadow-subtle: 0 8px 25px rgba(15, 23, 42, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--color-focus);
+      outline-offset: 3px;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(to bottom, rgba(248, 247, 244, 0.96), rgba(248, 247, 244, 0.9));
+      border-bottom: 1px solid rgba(229, 231, 235, 0.7);
+    }
+
+    .site-header__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand__mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 1px solid var(--color-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 600;
+      background: radial-gradient(circle at 0 0, #e5e7eb, #f9fafb);
+    }
+
+    .brand__text-main {
+      font-size: 0.98rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .brand__text-sub {
+      font-size: 0.75rem;
+      color: var(--color-muted);
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .site-nav__link {
+      position: relative;
+      padding: 0.25rem 0;
+      color: var(--color-muted);
+    }
+
+    .site-nav__link--active {
+      color: var(--color-text);
+    }
+
+    .site-nav__link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background-color: var(--color-text);
+      transition: width 160ms ease-out;
+    }
+
+    .site-nav__link:hover::after {
+      width: 100%;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      border-radius: 999px;
+      padding: 0.55rem 1.3rem;
+      font-size: 0.9rem;
+      border: 1px solid transparent;
+      background-color: var(--color-accent);
+      color: #f9fafb;
+      cursor: pointer;
+      transition: background-color 150ms ease-out, box-shadow 150ms ease-out, transform 120ms ease-out;
+      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.24);
+    }
+
+    .btn:hover {
+      background-color: #020617;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .btn--ghost {
+      background-color: transparent;
+      color: var(--color-text);
+      border-color: var(--color-border);
+      box-shadow: none;
+    }
+
+    .btn--ghost:hover {
+      background-color: #f3f4f6;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .layout {
+      flex: 1;
+    }
+
+    .hero {
+      padding: 2.75rem 1.25rem 2.5rem;
+    }
+
+    .hero__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.75fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--color-border);
+      background-color: rgba(255, 255, 255, 0.8);
+      font-size: 0.76rem;
+      color: var(--color-muted);
+      margin-bottom: 1.1rem;
+    }
+
+    .eyebrow__dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 0 0, #111827, #9ca3af);
+    }
+
+    .hero__title {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin: 0 0 1rem;
+    }
+
+    .hero__lead {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--color-muted);
+      max-width: 34rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero__meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+      margin-top: 1.3rem;
+    }
+
+    .hero__meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.8rem;
+      color: var(--color-muted);
+    }
+
+    .hero__meta-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background-color: #9ca3af;
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .pill-avatars {
+      display: flex;
+      align-items: center;
+    }
+
+    .pill-avatars__item {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      border: 2px solid #f9fafb;
+      background-color: #e5e7eb;
+      background-size: cover;
+      background-position: center;
+      margin-left: -8px;
+    }
+
+    .pill-avatars__item:first-child {
+      margin-left: 0;
+    }
+
+    .hero__right {
+      align-self: stretch;
+    }
+
+    .hero-card {
+      background-color: var(--color-bg-alt);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(229, 231, 235, 0.9);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .hero-card__image-shell {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: radial-gradient(circle at 0 0, #f3f4f6, #e5e7eb);
+      border: 1px solid var(--color-border);
+      padding: 0.9rem;
+      position: relative;
+      display: grid;
+      grid-template-columns: 3fr 2fr;
+      gap: 0.8rem;
+      align-items: center;
+    }
+
+    .hero-card__image-main {
+      border-radius: 14px;
+      border: 1px solid rgba(209, 213, 219, 0.8);
+      background: #f9fafb url("/assets/images/custom-portrait-hero-minimal-line-art.webp") center/cover no-repeat;
+      min-height: 190px;
+    }
+
+    .hero-card__image-side {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .hero-card__image-stack {
+      flex: 1;
+      border-radius: 12px;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      background: #f9fafb url("/assets/images/custom-portrait-couple-minimal-01.webp") center/cover no-repeat;
+      min-height: 88px;
+    }
+
+    .hero-card__image-note {
+      font-size: 0.7rem;
+      color: var(--color-muted);
+    }
+
+    .hero-card__badge {
+      position: absolute;
+      left: 1.2rem;
+      top: 1.2rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background-color: rgba(17, 24, 39, 0.9);
+      color: #f9fafb;
+      font-size: 0.7rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .hero-card__badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 0 0, #bbf7d0, #4ade80);
+    }
+
+    .hero-card__footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.8rem;
+    }
+
+    .hero-card__footer-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .hero-card__label {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.62rem;
+      color: var(--color-muted);
+    }
+
+    .hero-card__value {
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .hero-card__hint {
+      font-size: 0.8rem;
+      color: var(--color-muted);
+      text-align: right;
+    }
+
+    .section {
+      padding: 1.25rem 1.25rem 2.5rem;
+    }
+
+    .section__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .section__header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section__eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.45rem;
+    }
+
+    .section__title {
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .section__lede {
+      font-size: 0.95rem;
+      color: var(--color-muted);
+      max-width: 30rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 1.4rem;
+    }
+
+    .grid--three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .card {
+      background-color: var(--color-bg-alt);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.1rem 1.2rem;
+      border: 1px solid rgba(229, 231, 235, 0.9);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .card__kicker {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--color-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .card__title {
+      font-size: 1rem;
+      margin: 0 0 0.45rem;
+    }
+
+    .card__body {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: var(--color-muted);
+    }
+
+    .card__meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      margin-top: 0.8rem;
+      color: var(--color-muted);
+    }
+
+    .list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .list--checks {
+      display: grid;
+      gap: 0.4rem;
+      margin-top: 0.6rem;
+    }
+
+    .list--checks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .list__icon {
+      width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      border: 1px solid var(--color-border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .text-muted {
+      color: var(--color-muted);
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.75rem;
+    }
+
+    .kpi {
+      padding: 0.8rem 1rem;
+      border-radius: 999px;
+      border: 1px solid rgba(209, 213, 219, 0.9);
+      background-color: rgba(255, 255, 255, 0.8);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.6rem;
+      font-size: 0.8rem;
+    }
+
+    .kpi__value {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .kpi__label {
+      color: var(--color-muted);
+    }
+
+    .trust {
+      display: grid;
+      grid-template-columns: 3fr 2fr;
+      gap: 1.6rem;
+      margin-top: 1.6rem;
+      align-items: center;
+    }
+
+    .trust__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      border: 1px dashed var(--color-border);
+      font-size: 0.78rem;
+      color: var(--color-muted);
+      margin-bottom: 0.7rem;
+    }
+
+    .trust__logos {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      font-size: 0.86rem;
+    }
+
+    .badge-pill {
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--color-border);
+      font-size: 0.7rem;
+      color: var(--color-muted);
+    }
+
+    .email-capture {
+      padding: 1.1rem 1.2rem;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(209, 213, 219, 0.95);
+      background: linear-gradient(135deg, #f9fafb, #f3f4f6);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .email-capture__title {
+      font-size: 0.95rem;
+      margin: 0 0 0.3rem;
+    }
+
+    .email-capture__desc {
+      font-size: 0.82rem;
+      color: var(--color-muted);
+      margin: 0 0 0.7rem;
+    }
+
+    .email-capture__form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      width: 100%;
+    }
+
+    .field--inline {
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .field__label {
+      font-size: 0.78rem;
+      color: var(--color-muted);
+    }
+
+    .field__input,
+    .field__textarea,
+    .field__select {
+      border-radius: 999px;
+      border: 1px solid var(--color-border);
+      padding: 0.55rem 0.75rem;
+      font-size: 0.85rem;
+      font-family: inherit;
+      color: var(--color-text);
+      background-color: rgba(255, 255, 255, 0.9);
+    }
+
+    .field__textarea {
+      border-radius: 12px;
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .field__hint {
+      font-size: 0.75rem;
+      color: var(--color-muted);
+    }
+
+    .field__error {
+      display: none;
+      font-size: 0.75rem;
+      color: #b91c1c;
+    }
+
+    .field--error .field__error {
+      display: block;
+    }
+
+    .breadcrumb {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem 0.25rem;
+      font-size: 0.78rem;
+      color: var(--color-muted);
+    }
+
+    .breadcrumb nav {
+      display: inline-flex;
+      gap: 0.3rem;
+      align-items: center;
+    }
+
+    .breadcrumb__item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .breadcrumb__separator {
+      color: #d1d5db;
+    }
+
+    .content-longform {
+      font-size: 0.95rem;
+      line-height: 1.9;
+      color: var(--color-muted);
+      max-width: 52rem;
+    }
+
+    .content-longform h2 {
+      font-size: 1.05rem;
+      margin-top: 1.6rem;
+      margin-bottom: 0.65rem;
+      color: var(--color-text);
+    }
+
+    .content-longform p {
+      margin: 0 0 0.9rem;
+    }
+
+    .content-longform ul {
+      padding-left: 1.1rem;
+      margin: 0 0 0.9rem;
+    }
+
+    .content-longform li {
+      margin-bottom: 0.25rem;
+    }
+
+    .site-footer {
+      border-top: 1px solid rgba(229, 231, 235, 0.9);
+      padding: 1.4rem 1.25rem 1.7rem;
+      background-color: #f3f4f6;
+    }
+
+    .site-footer__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--color-muted);
+    }
+
+    .site-footer__nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .site-footer__note {
+      max-width: 22rem;
+    }
+
+    .sr-only {
+      border: 0;
+      clip: rect(0 0 0 0);
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      padding: 0;
+      position: absolute;
+      width: 1px;
+      white-space: nowrap;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 0.75rem;
+      top: -40px;
+      padding: 0.4rem 0.7rem;
+      background-color: #111827;
+      color: #f9fafb;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      z-index: 50;
+      transition: top 0.14s ease-out;
+    }
+
+    .skip-link:focus {
+      top: 0.75rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero__inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero__right {
+        order: -1;
+      }
+
+      .section__header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .grid--three {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .trust {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .site-header__inner {
+        padding-inline: 1rem;
+      }
+
+      .hero {
+        padding-inline: 1rem;
+      }
+
+      .section {
+        padding-inline: 1rem;
+      }
+
+      .site-nav {
+        display: none;
+      }
+
+      .hero-card {
+        padding: 1.1rem;
+      }
+
+      .hero-card__image-shell {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-card__footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .grid--three {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .kpi-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .email-capture__form {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .site-footer__inner {
+        flex-direction: column;
+      }
+    }
+  </style>
+
+  <!-- Global stylesheet -->
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+
+  <!-- GA4 placeholder -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+
+  <!-- JSON-LD Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "BuildByTestudio",
+    "url": "https://www.buildbytestudio.com/",
+    "logo": "https://www.buildbytestudio.com/assets/images/buildbytestudio-logo-primary.png",
+    "sameAs": [
+      "https://www.etsy.com/shop/BuildByTestudio"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="page">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="/" class="brand">
+          <div class="brand__mark" aria-hidden="true">Bb</div>
+          <div>
+            <div class="brand__text-main">BuildByTestudio</div>
+            <div class="brand__text-sub">Custom digital portraits</div>
+          </div>
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="/" class="site-nav__link site-nav__link--active">Home</a>
+          <a href="/portfolio/" class="site-nav__link">Portfolio</a>
+          <a href="/custom-portrait/" class="site-nav__link">Custom Portrait</a>
+          <a href="/about/" class="site-nav__link">About</a>
+          <a href="/faq/" class="site-nav__link">FAQ</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/contact/" class="site-nav__link">Contact</a>
+        </nav>
+
+        <a href="/custom-portrait/" class="btn btn--ghost">
+          Start your portrait
+        </a>
+      </div>
+    </header>
+
+    <div class="breadcrumb" aria-label="Breadcrumb">
+      <nav>
+        <span class="breadcrumb__item">
+          <span aria-current="page">Home</span>
+        </span>
+      </nav>
+    </div>
+
+    <main id="main" class="layout" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              <span>Made from your favorite photo in 3–5 days</span>
+            </div>
+            <h1 id="hero-title" class="hero__title">
+              Custom Digital Portraits — Minimal, Modern, Made from Your Photo
+            </h1>
+            <p class="hero__lead">
+              Turn your everyday snapshots into a custom digital portrait that looks at home in a gallery wall. BuildByTestudio creates clean, minimal line art portraits you can download, print, and gift — without worrying about file quality or confusing design tools.
+            </p>
+
+            <div class="hero__actions">
+              <a href="/custom-portrait/" class="btn">
+                Order your custom portrait
+              </a>
+              <a href="/portfolio/" class="btn btn--ghost">
+                View style examples
+              </a>
+            </div>
+
+            <div class="hero__meta">
+              <div class="hero__meta-item">
+                <span class="hero__meta-dot" aria-hidden="true"></span>
+                <span>Perfect for anniversaries, housewarmings &amp; thank‑you gifts</span>
+              </div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-dot" aria-hidden="true"></span>
+                <span>High‑resolution printable files for frames, canvas or digital displays</span>
+              </div>
+            </div>
+
+            <div class="kpi-row" aria-label="Key service highlights">
+              <div class="kpi">
+                <div class="kpi__value">3–5 day</div>
+                <div class="kpi__label">turnaround with proof</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__value">Print‑ready</div>
+                <div class="kpi__label">300 DPI digital files</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__value">Unlimited</div>
+                <div class="kpi__label">personal use printing</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero__right" aria-label="Sample portrait preview and email lead form">
+            <div class="hero-card">
+              <div class="hero-card__image-shell">
+                <div class="hero-card__badge">
+                  <span class="hero-card__badge-dot" aria-hidden="true"></span>
+                  <span>Upload → Approve → Download</span>
+                </div>
+                <div class="hero-card__image-main" role="img" aria-label="Minimal line art custom digital portrait of a couple on a neutral background"></div>
+                <div class="hero-card__image-side">
+                  <div class="hero-card__image-stack" role="img" aria-label="Side view of a custom digital portrait featuring a modern couple illustration"></div>
+                  <p class="hero-card__image-note">
+                    Image styles: minimal line art, soft color blocking, warm neutral palette. Files delivered as high‑resolution PNG and print‑ready PDF.
+                  </p>
+                </div>
+              </div>
+              <div class="hero-card__footer">
+                <div class="hero-card__footer-group">
+                  <span class="hero-card__label">Average Etsy rating</span>
+                  <span class="hero-card__value">4.9 ★ from portrait buyers</span>
+                </div>
+                <div class="hero-card__footer-group hero-card__hint">
+                  <span>Links through to our Etsy shop for reviews and additional examples.</span>
+                </div>
+              </div>
+            </div>
+
+            <section class="email-capture" aria-labelledby="lead-magnet-title">
+              <h2 id="lead-magnet-title" class="email-capture__title">
+                Free guide: 5 tips for choosing the perfect portrait photo
+              </h2>
+              <p class="email-capture__desc">
+                Drop your email below to get a short checklist that helps you pick a clear, flattering reference photo for your personalized printable portrait.
+              </p>
+              <form class="email-capture__form" id="lead-magnet-form" novalidate>
+                <div class="field field--inline">
+                  <label for="lead-email" class="field__label">Email address</label>
+                  <input
+                    type="email"
+                    id="lead-email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                    class="field__input"
+                    placeholder="you@example.com"
+                    aria-describedby="lead-email-hint"
+                  />
+                  <p id="lead-email-hint" class="field__hint">
+                    No spam — just helpful portrait tips and launch discounts.
+                  </p>
+                  <p class="field__error" id="lead-email-error">Please enter a valid email address.</p>
+                </div>
+                <button type="submit" class="btn">
+                  Email me the tips
+                </button>
+              </form>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how-it-works-title">
+        <div class="section__inner">
+          <div class="section__header">
+            <div>
+              <p class="section__eyebrow">How it works</p>
+              <h2 id="how-it-works-title" class="section__title">A three‑step process built for busy gift‑givers</h2>
+            </div>
+            <p class="section__lede">
+              You do not need design software or printing experience. We guide you from photo upload to finished minimal line art portrait ready for frames, canvases or digital displays.
+            </p>
+          </div>
+
+          <div class="grid grid--three" aria-label="Three step process">
+            <article class="card">
+              <p class="card__kicker">Step 01</p>
+              <h3 class="card__title">Upload a photo &amp; share details</h3>
+              <p class="card__body">
+                Choose a clear photo that captures the people, pets or place you love. Tell us whether you want a minimalist line art portrait, a soft color block illustration, or a mixed style. You can upload your image and preferences on the
+                <a href="/custom-portrait/">custom portrait order page</a>.
+              </p>
+              <div class="card__meta">
+                <span>Best results: bright, sharp, front‑facing photos</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="card__kicker">Step 02</p>
+              <h3 class="card__title">Review your proof and request tweaks</h3>
+              <p class="card__body">
+                Within 3–5 business days we send a digital proof of your personalized printable portrait. You can request small adjustments such as line weight, background color or minor pose refinements so the final illustration matches your space.
+              </p>
+              <div class="card__meta">
+                <span>Two rounds of proof edits included</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="card__kicker">Step 03</p>
+              <h3 class="card__title">Download &amp; print in your favorite format</h3>
+              <p class="card__body">
+                Once approved, we deliver high‑resolution PNG and print‑ready PDF files you can use for frames, canvas prints or digital art displays. You own a timeless, modern custom digital portrait that is easy to reprint for future gifts.
+              </p>
+              <div class="card__meta">
+                <span>Works for 5×7, 8×10, 11×14 and 16×20 frames</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-portfolio-title">
+        <div class="section__inner">
+          <div class="section__header">
+            <div>
+              <p class="section__eyebrow">Featured portraits</p>
+              <h2 id="featured-portfolio-title" class="section__title">A few BuildByTestudio favorites</h2>
+            </div>
+            <p class="section__lede">
+              Explore three of our most‑requested styles — perfect for couples, families and milestone events. See more examples in the full
+              <a href="/portfolio/">portrait portfolio</a>.
+            </p>
+          </div>
+
+          <div class="grid grid--three">
+            <article class="card">
+              <div class="stack">
+                <figure>
+                  <img
+                    src="/assets/images/custom-portrait-couple-minimal-01.webp"
+                    alt="Minimal line art portrait of a couple on a neutral beige background"
+                    loading="lazy"
+                  />
+                  <figcaption class="field__hint">Minimal line art couple portrait — soft neutral background, clean outlines.</figcaption>
+                </figure>
+                <div>
+                  <h3 class="card__title">Minimal couple line art</h3>
+                  <p class="card__body">
+                    Ideal for anniversaries and engagement gifts. This minimal line art portrait focuses on pose, connection and negative space so the artwork feels calm and timeless in any room.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="stack">
+                <figure>
+                  <img
+                    src="/assets/images/custom-portrait-family-soft-color-01.webp"
+                    alt="Soft color block family portrait with parents and child in a warm neutral palette"
+                    loading="lazy"
+                  />
+                  <figcaption class="field__hint">Soft color block family portrait — warm palette for cozy living rooms.</figcaption>
+                </figure>
+                <div>
+                  <h3 class="card__title">Soft color family illustration</h3>
+                  <p class="card__body">
+                    A slightly more detailed style with gentle color blocks that hint at clothing and background, while still feeling minimal. Great for family gallery walls and home office decor.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="stack">
+                <figure>
+                  <img
+                    src="/assets/images/custom-portrait-pet-minimal-01.webp"
+                    alt="Minimal pet portrait of a dog in simple line art style"
+                    loading="lazy"
+                  />
+                  <figcaption class="field__hint">Minimal pet portrait — a clean line drawing that celebrates their personality.</figcaption>
+                </figure>
+                <div>
+                  <h3 class="card__title">Minimal pet portrait</h3>
+                  <p class="card__body">
+                    A modern way to celebrate the pets in your life. We emphasize expression and posture while keeping the lines simple so the illustration works in both playful and refined interiors.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="trust-title">
+        <div class="section__inner">
+          <div class="trust">
+            <div>
+              <p class="trust__badge">
+                <span aria-hidden="true">◎</span>
+                <span>Real reviews, secure checkout, clear delivery</span>
+              </p>
+              <h2 id="trust-title" class="section__title">Trusted Etsy seller with a focus on calm, minimal design</h2>
+              <p class="text-muted">
+                BuildByTestudio began as a small Etsy shop by Salman, a designer who loves quiet, uncluttered illustration. Each custom digital portrait is drawn by hand using your uploaded photo, then refined for clarity at print sizes. Because you receive files instead of physical frames, you can print locally, reuse the artwork for multiple gifts, and choose the exact materials that fit your budget.
+              </p>
+              <ul class="list list--checks" aria-label="Reasons customers choose BuildByTestudio">
+                <li>
+                  <span class="list__icon" aria-hidden="true">✓</span>
+                  <span>File‑only delivery means fast turnaround and no shipping delays.</span>
+                </li>
+                <li>
+                  <span class="list__icon" aria-hidden="true">✓</span>
+                  <span>Minimal line art portrait styles that stay in style for years, not trends.</span>
+                </li>
+                <li>
+                  <span class="list__icon" aria-hidden="true">✓</span>
+                  <span>Clear communication about proofs, changes and printing recommendations.</span>
+                </li>
+              </ul>
+              <div class="trust__logos">
+                <a href="https://www.etsy.com/shop/BuildByTestudio" class="badge-pill">
+                  View reviews on Etsy →
+                  <span class="sr-only">Opens BuildByTestudio Etsy shop in a new tab</span>
+                </a>
+                <span>Over 100+ portrait orders fulfilled across gifts and personal projects.</span>
+              </div>
+            </div>
+
+            <div class="email-capture">
+              <h2 class="email-capture__title">Ready to see what your photo could look like as art?</h2>
+              <p class="email-capture__desc">
+                Use the quick preview form below to send a reference photo and a short note. We will reply with style suggestions and a simple quote before you place an order.
+              </p>
+              <form id="quick-preview-form" enctype="multipart/form-data" novalidate>
+                <div class="stack">
+                  <div class="field">
+                    <label for="preview-email" class="field__label">Email address</label>
+                    <input
+                      type="email"
+                      id="preview-email"
+                      name="email"
+                      class="field__input"
+                      required
+                      autocomplete="email"
+                      placeholder="you@example.com"
+                    />
+                    <p class="field__error" id="preview-email-error">Please enter a valid email address.</p>
+                  </div>
+                  <div class="field">
+                    <label for="preview-file" class="field__label">Optional reference photo</label>
+                    <input
+                      type="file"
+                      id="preview-file"
+                      name="photo"
+                      accept=".jpg,.jpeg,.png,.webp,.heic"
+                      class="field__input"
+                    />
+                    <p class="field__hint">Upload a clear photo (max 10 MB). You can also attach this later.</p>
+                  </div>
+                  <div class="field">
+                    <label for="preview-notes" class="field__label">What are you imagining?</label>
+                    <textarea
+                      id="preview-notes"
+                      name="notes"
+                      class="field__textarea"
+                      rows="3"
+                      placeholder="E.g. anniversary gift, minimal black line art, warm beige background, include our dog."
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="btn">
+                    Send quick preview request
+                  </button>
+                  <p class="field__hint">
+                    This is a pre‑order inquiry only. No payment is collected through this form. For live ordering, we will link you directly to Etsy or your preferred checkout.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="seo-copy-title">
+        <div class="section__inner">
+          <article class="content-longform">
+            <h2 id="seo-copy-title">A calm, minimal alternative to cluttered wall art</h2>
+            <p>
+              When you search for a <strong>custom digital portrait</strong>, you are often met with busy illustrations, heavy textures and bright, trendy colors. BuildByTestudio takes a different approach. Our work is guided by interior design principles — neutral palettes, soft shapes and breathing room between lines — so your portrait feels like it was made to live inside your home rather than simply filling a frame. Instead of crowding in every background detail, we focus on expressions, posture and the relationship between subjects.
+            </p>
+            <p>
+              Every project begins with your photo. You can send a quick phone snapshot, a professional shoot or a mix of reference images. We then translate the scene into a <em>minimal line art portrait</em> that strips away distractions without losing personality. This approach works especially well for couples portraits, family groupings and quiet everyday moments like coffee on the sofa or walking your dog through the city.
+            </p>
+            <p>
+              Because you receive high‑resolution files rather than a single framed object, your personalized printable portrait remains flexible long after delivery. You might first print it at 8×10 for a bedroom wall, then later reuse the artwork on a wedding anniversary card or photo book cover. Many clients also keep a digital version on their phone wallpaper or tablet lock screen, giving them a small moment of joy each time they unlock a device.
+            </p>
+            <h2>Designed to print beautifully at multiple sizes</h2>
+            <p>
+              Technical quality matters for a printable artwork. We export each file at 300 DPI with common aspect ratios, so you can print locally without worrying about pixelation. Need to size your custom digital portrait for an 11×14 frame? Want to explore a large 18×24 canvas for a statement wall? We advise you on proportions and cropping so your artwork looks intentional, not stretched or trimmed.
+            </p>
+            <p>
+              If you are new to printing, you will also receive a short PDF guide with recommendations for paper types, frame styles and common online or local printers. This takes the uncertainty out of gifting; you can focus on the sentiment while we handle the technical details. For those who primarily want a digital‑only display, we optimize versions of your file that are suitable for social profiles, email banners and digital invitations.
+            </p>
+            <h2>Made for modern gifts and meaningful everyday decor</h2>
+            <p>
+              A personalized printable portrait quickly becomes a conversation piece, especially when it captures a small but meaningful memory: a first apartment together, a favorite travel photo, a candid laugh shared with a parent. Compared to generic art prints, custom illustrations feel both familiar and elevated. Because the style is intentionally minimal, your portrait will not clash with existing decor — it can sit alongside photography, typography or abstract paintings without overwhelming the space.
+            </p>
+            <p>
+              Popular uses for BuildByTestudio portraits include anniversary gifts, wedding and engagement presents, thank‑you gifts for hosts or mentors, and commemorative artwork for new homes or big career milestones. Some clients even create a small series over time: a couple portrait, then a wedding day illustration, then a family portrait with children or pets added in later years.
+            </p>
+            <h2>Simple next steps</h2>
+            <p>
+              To get started, visit the <a href="/custom-portrait/">custom portrait order page</a> where you can choose your preferred style, see transparent pricing tiers and submit your photo. If you would like to browse more examples before deciding, explore the <a href="/portfolio/">portrait portfolio</a> for a wider range of poses, outfits and environments. When you are ready, use the <a href="/contact/">contact form</a> to ask any final questions or discuss a unique idea such as adding hand‑lettered text or combining multiple photos.
+            </p>
+            <p>
+              Whether you are building a gallery wall or searching for a one‑of‑a‑kind gift, a minimal, modern custom digital portrait from BuildByTestudio offers a thoughtful way to celebrate the relationships and places that matter most.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <div class="brand">
+            <div class="brand__mark" aria-hidden="true">Bb</div>
+            <div>
+              <div class="brand__text-main">BuildByTestudio</div>
+              <div class="brand__text-sub">Custom digital portraits</div>
+            </div>
+          </div>
+          <p class="site-footer__note">
+            Minimal, modern portrait illustrations created from your favorite photos. Delivered as printable digital files so you can frame, reprint and share on your own terms.
+          </p>
+        </div>
+        <div>
+          <nav class="site-footer__nav" aria-label="Footer navigation">
+            <a href="/custom-portrait/">Order a portrait</a>
+            <a href="/portfolio/">Portrait portfolio</a>
+            <a href="/blog/">Portrait tips blog</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+          <p>© <span id="year"></span> BuildByTestudio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
+
+

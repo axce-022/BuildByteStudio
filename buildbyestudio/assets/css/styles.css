@@ -1,0 +1,28 @@
+/* Additional global styles for BuildByTestudio
+   Keep this file light; critical layout is inlined per page for performance. */
+
+body {
+  scroll-behavior: smooth;
+}
+
+/* Utility classes that may be used across pages */
+.u-visually-hidden {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  white-space: nowrap;
+}
+
+.u-text-center {
+  text-align: center;
+}
+
+.u-mt-lg {
+  margin-top: 2rem;
+}
+

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Portfolio — Custom Portrait Examples | BuildByTestudio</title>
+  <meta name="description" content="Browse custom digital portrait examples from BuildByTestudio. Minimal line art, couple portraits, family illustrations and pet portraits in a neutral palette." />
+  <link rel="canonical" href="https://www.buildbytestudio.com/portfolio/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Portfolio — Custom Portrait Examples | BuildByTestudio" />
+  <meta property="og:description" content="See 24 examples of minimal, modern custom digital portraits across couples, families and pets." />
+  <meta property="og:url" content="https://www.buildbytestudio.com/portfolio/" />
+  <meta property="og:image" content="https://www.buildbytestudio.com/assets/images/custom-portrait-portfolio-social.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Portfolio — Custom Portrait Examples | BuildByTestudio" />
+  <meta name="twitter:description" content="See 24 examples of minimal, modern custom digital portraits across couples, families and pets." />
+  <meta name="twitter:image" content="https://www.buildbytestudio.com/assets/images/custom-portrait-portfolio-social.jpg" />
+
+  <link rel="icon" href="/assets/images/favicon-32.png" sizes="32x32" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+
+  <style>
+    :root {
+      --color-bg: #f8f7f4;
+      --color-bg-alt: #ffffff;
+      --color-text: #111827;
+      --color-muted: #6b7280;
+      --color-border: #e5e7eb;
+      --max-width: 1120px;
+      --radius-md: 12px;
+      --shadow-subtle: 0 8px 25px rgba(15, 23, 42, 0.04);
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid #111827;
+      outline-offset: 3px;
+    }
+    .page { min-height: 100vh; display: flex; flex-direction: column; }
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(to bottom, rgba(248,247,244,.96), rgba(248,247,244,.9));
+      border-bottom: 1px solid rgba(229,231,235,.7);
+    }
+    .site-header__inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+    .brand { display:flex; align-items:center; gap:0.75rem; }
+    .brand__mark {
+      width:32px; height:32px; border-radius:999px;
+      border:1px solid var(--color-border);
+      display:flex; align-items:center; justify-content:center;
+      font-size:0.9rem; font-weight:600;
+      background: radial-gradient(circle at 0 0,#e5e7eb,#f9fafb);
+    }
+    .brand__text-main {
+      font-size:0.98rem; font-weight:600;
+      text-transform:uppercase; letter-spacing:0.06em;
+    }
+    .brand__text-sub { font-size:0.75rem; color:var(--color-muted); }
+    .site-nav { display:flex; align-items:center; gap:1.5rem; font-size:0.9rem; }
+    .site-nav__link { color:#6b7280; position:relative; padding:0.25rem 0; }
+    .site-nav__link--active { color:var(--color-text); }
+    .breadcrumb {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem 0.25rem;
+      font-size: 0.78rem;
+      color: var(--color-muted);
+    }
+    .breadcrumb nav { display:inline-flex; gap:0.3rem; align-items:center; }
+    .breadcrumb__separator { color:#d1d5db; }
+    main { flex:1; }
+    .section { padding: 2rem 1.25rem 2.5rem; }
+    .section__inner { max-width: var(--max-width); margin:0 auto; }
+    .section__eyebrow {
+      font-size:0.8rem; letter-spacing:0.16em;
+      text-transform:uppercase; color:var(--color-muted);
+      margin-bottom:0.4rem;
+    }
+    h1 {
+      font-size:1.7rem; margin:0 0 0.6rem;
+      letter-spacing:-0.03em;
+    }
+    .section__lede {
+      font-size:0.98rem; color:var(--color-muted);
+      max-width:40rem; line-height:1.7;
+    }
+    .filters {
+      display:flex; flex-wrap:wrap; gap:0.5rem;
+      margin:1.5rem 0 0.75rem;
+    }
+    .filter-chip {
+      border-radius:999px;
+      border:1px solid var(--color-border);
+      padding:0.3rem 0.75rem;
+      font-size:0.8rem;
+      background-color:#f9fafb;
+      cursor:pointer;
+    }
+    .filter-chip--active {
+      background-color:#111827;
+      color:#f9fafb;
+      border-color:#111827;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:1.2rem;
+      margin-top:1.25rem;
+    }
+    .tile {
+      background-color:var(--color-bg-alt);
+      border-radius:var(--radius-md);
+      overflow:hidden;
+      border:1px solid rgba(229,231,235,.9);
+      box-shadow:var(--shadow-subtle);
+    }
+    .tile img { display:block; width:100%; height:auto; }
+    .tile__body { padding:0.75rem 0.85rem 0.9rem; }
+    .tile__label {
+      font-size:0.8rem; color:var(--color-muted);
+      margin-bottom:0.2rem;
+    }
+    .tile__title {
+      font-size:0.92rem;
+      margin:0 0 0.2rem;
+    }
+    .tile__meta {
+      font-size:0.76rem; color:var(--color-muted);
+    }
+    .legend {
+      font-size:0.8rem; color:var(--color-muted);
+      margin-top:1rem;
+    }
+    .site-footer {
+      border-top:1px solid rgba(229,231,235,.9);
+      padding:1.4rem 1.25rem 1.7rem;
+      background-color:#f3f4f6;
+      font-size:0.8rem; color:var(--color-muted);
+    }
+    .site-footer__inner {
+      max-width:var(--max-width); margin:0 auto;
+      display:flex; justify-content:space-between;
+      flex-wrap:wrap; gap:1.2rem;
+    }
+    .site-footer__nav {
+      display:flex; flex-wrap:wrap; gap:0.75rem;
+    }
+    .sr-only {
+      border:0; clip:rect(0 0 0 0); height:1px;
+      margin:-1px; overflow:hidden; padding:0;
+      position:absolute; width:1px; white-space:nowrap;
+    }
+    .skip-link {
+      position:absolute; left:0.75rem; top:-40px;
+      padding:0.4rem 0.7rem; background-color:#111827;
+      color:#f9fafb; border-radius:999px;
+      font-size:0.8rem; z-index:50;
+      transition:top 0.14s ease-out;
+    }
+    .skip-link:focus { top:0.75rem; }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    }
+    @media (max-width: 640px) {
+      .site-nav { display:none; }
+      .grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .site-footer__inner { flex-direction:column; }
+    }
+    @media (max-width: 480px) {
+      .grid { grid-template-columns:repeat(1,minmax(0,1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="page">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="/" class="brand">
+          <div class="brand__mark" aria-hidden="true">Bb</div>
+          <div>
+            <div class="brand__text-main">BuildByTestudio</div>
+            <div class="brand__text-sub">Custom digital portraits</div>
+          </div>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="/" class="site-nav__link">Home</a>
+          <a href="/portfolio/" class="site-nav__link site-nav__link--active">Portfolio</a>
+          <a href="/custom-portrait/" class="site-nav__link">Custom Portrait</a>
+          <a href="/about/" class="site-nav__link">About</a>
+          <a href="/faq/" class="site-nav__link">FAQ</a>
+          <a href="/blog/" class="site-nav__link">Blog</a>
+          <a href="/contact/" class="site-nav__link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="breadcrumb" aria-label="Breadcrumb">
+      <nav>
+        <span>Home</span>
+        <span class="breadcrumb__separator">/</span>
+        <span aria-current="page">Portfolio</span>
+      </nav>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section class="section" aria-labelledby="portfolio-title">
+        <div class="section__inner">
+          <p class="section__eyebrow">Portfolio</p>
+          <h1 id="portfolio-title">Custom digital portrait examples</h1>
+          <p class="section__lede">
+            Explore a curated selection of minimalist line art portraits, couple illustrations, family scenes and pet portraits. Use the filters to browse by style and imagine how your own photo could translate into a calm, modern artwork.
+          </p>
+
+          <div class="filters" role="tablist" aria-label="Filter portraits by style">
+            <button class="filter-chip filter-chip--active" data-filter="all" role="tab" aria-selected="true">All styles</button>
+            <button class="filter-chip" data-filter="minimal" role="tab" aria-selected="false">Minimal line art</button>
+            <button class="filter-chip" data-filter="couple" role="tab" aria-selected="false">Couple</button>
+            <button class="filter-chip" data-filter="family" role="tab" aria-selected="false">Family</button>
+          </div>
+
+          <div class="grid" id="portfolio-grid">
+            <!-- 24 placeholder tiles, semantic filenames and alt text -->
+            <!-- Minimal / Couple / Family combinations -->
+            <!-- Row 1 -->
+            <article class="tile" data-style="minimal couple">
+              <a href="#!" aria-label="View details of minimal couple portrait 01">
+                <img src="/assets/images/custom-portrait-couple-minimal-01.webp" alt="Minimal line art couple portrait on a soft neutral background" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Couple</div>
+                  <h2 class="tile__title">Evening walk, city skyline</h2>
+                  <div class="tile__meta">Two figures · neutral beige · 8×10&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal couple">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-couple-minimal-02.webp" alt="Minimal line art portrait of a couple seated on a sofa" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Couple</div>
+                  <h2 class="tile__title">Cozy sofa portrait</h2>
+                  <div class="tile__meta">Two figures · warm gray · 11×14&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-minimal-01.webp" alt="Minimal line art family portrait with parents and child" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Family</div>
+                  <h2 class="tile__title">Living room storytime</h2>
+                  <div class="tile__meta">Three figures · off‑white · 11×14&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-minimal-02.webp" alt="Minimal family portrait walking outdoors with a child" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Family</div>
+                  <h2 class="tile__title">Weekend park walk</h2>
+                  <div class="tile__meta">Three figures · pale sand · 16×20&quot;</div>
+                </div>
+              </a>
+            </article>
+
+            <!-- Row 2 -->
+            <article class="tile" data-style="minimal">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-solo-minimal-01.webp" alt="Minimal portrait of a person reading a book in line art" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal</div>
+                  <h2 class="tile__title">Quiet reading nook</h2>
+                  <div class="tile__meta">Single figure · neutral clay · 8×10&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-solo-minimal-02.webp" alt="Minimal portrait of a person holding a coffee cup" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal</div>
+                  <h2 class="tile__title">Morning coffee ritual</h2>
+                  <div class="tile__meta">Single figure · light stone · A4</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-soft-color-02.webp" alt="Soft color family portrait with warm tones" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Family</div>
+                  <h2 class="tile__title">Kitchen breakfast scene</h2>
+                  <div class="tile__meta">Four figures · warm neutrals · 11×14&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-soft-color-03.webp" alt="Family portrait on a beach with soft pastel blocks of color" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Family</div>
+                  <h2 class="tile__title">Beach holiday memory</h2>
+                  <div class="tile__meta">Four figures · pastel sand · 16×20&quot;</div>
+                </div>
+              </a>
+            </article>
+
+            <!-- Row 3 -->
+            <article class="tile" data-style="couple">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-couple-soft-color-01.webp" alt="Soft color couple portrait holding hands" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Couple</div>
+                  <h2 class="tile__title">Front porch moment</h2>
+                  <div class="tile__meta">Two figures · warm taupe · 11×14&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="couple">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-couple-soft-color-02.webp" alt="Couple portrait dancing in a living room" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Couple</div>
+                  <h2 class="tile__title">First dance at home</h2>
+                  <div class="tile__meta">Two figures · warm ivory · 8×10&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-minimal-03.webp" alt="Minimal line art portrait of parents with newborn" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Family</div>
+                  <h2 class="tile__title">Newborn snuggle</h2>
+                  <div class="tile__meta">Three figures · light cream · 11×14&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal couple">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-couple-minimal-03.webp" alt="Minimal couple portrait side by side" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Couple</div>
+                  <h2 class="tile__title">Side‑by‑side silhouette</h2>
+                  <div class="tile__meta">Two figures · cool gray · A3</div>
+                </div>
+              </a>
+            </article>
+
+            <!-- Row 4 -->
+            <article class="tile" data-style="minimal">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-pet-minimal-02.webp" alt="Minimal pet portrait of a cat in line art" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal</div>
+                  <h2 class="tile__title">Sunlit window cat</h2>
+                  <div class="tile__meta">Pet portrait · neutral cream · 8×10&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-pet-minimal-03.webp" alt="Minimal pet portrait of a dog lying down" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal</div>
+                  <h2 class="tile__title">Favorite nap spot</h2>
+                  <div class="tile__meta">Pet portrait · warm beige · 5×7&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-soft-color-04.webp" alt="Family portrait of parents and two children on a sofa" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Family</div>
+                  <h2 class="tile__title">Sunday movie night</h2>
+                  <div class="tile__meta">Four figures · soft stone · 11×14&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-soft-color-05.webp" alt="Family portrait with grandparents and grandchildren" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Family</div>
+                  <h2 class="tile__title">Grandparents day</h2>
+                  <div class="tile__meta">Six figures · warm neutrals · 16×20&quot;</div>
+                </div>
+              </a>
+            </article>
+
+            <!-- Row 5 -->
+            <article class="tile" data-style="couple">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-couple-soft-color-03.webp" alt="Couple portrait walking through a city in soft color blocks" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Couple</div>
+                  <h2 class="tile__title">City stroll</h2>
+                  <div class="tile__meta">Two figures · cool sand · 11×14&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="couple minimal">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-couple-minimal-04.webp" alt="Minimal line art portrait of a couple sharing coffee" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Couple</div>
+                  <h2 class="tile__title">Morning coffee date</h2>
+                  <div class="tile__meta">Two figures · light oatmeal · 8×10&quot;</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal family">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-family-minimal-04.webp" alt="Minimal family portrait with parent holding a child" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal · Family</div>
+                  <h2 class="tile__title">Quiet balcony moment</h2>
+                  <div class="tile__meta">Two figures · soft gray · A4</div>
+                </div>
+              </a>
+            </article>
+            <article class="tile" data-style="minimal">
+              <a href="#!">
+                <img src="/assets/images/custom-portrait-solo-minimal-03.webp" alt="Minimal portrait of a person with headphones listening to music" loading="lazy" />
+                <div class="tile__body">
+                  <div class="tile__label">Minimal</div>
+                  <h2 class="tile__title">Studio focus</h2>
+                  <div class="tile__meta">Single figure · muted stone · 8×10&quot;</div>
+                </div>
+              </a>
+            </article>
+          </div>
+
+          <p class="legend">
+            Tap on any portrait to reference it when you reach out via the <a href="/contact/">contact page</a> or when sending a message through our Etsy shop. Mention the style label (for example “Minimal · Couple, Morning coffee date”) so we can quickly understand the look you love.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <div class="brand">
+            <div class="brand__mark" aria-hidden="true">Bb</div>
+            <div>
+              <div class="brand__text-main">BuildByTestudio</div>
+              <div class="brand__text-sub">Custom digital portraits</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <nav class="site-footer__nav" aria-label="Footer navigation">
+            <a href="/custom-portrait/">Order a portrait</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+          <p>© <span id="year"></span> BuildByTestudio.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/assets/js/main.js" defer></script>
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll(".filter-chip");
+      var tiles = document.querySelectorAll(".tile");
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          buttons.forEach(function (b) {
+            b.classList.remove("filter-chip--active");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("filter-chip--active");
+          btn.setAttribute("aria-selected", "true");
+          var filter = btn.getAttribute("data-filter");
+          tiles.forEach(function (tile) {
+            var style = tile.getAttribute("data-style") || "";
+            if (filter === "all" || style.indexOf(filter) !== -1) {
+              tile.style.display = "";
+            } else {
+              tile.style.display = "none";
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+
+
